@@ -8,12 +8,5 @@
   <a href="https://dev.to/bussularf"><img src="https://img.shields.io/badge/-DEV.TO-%23333?style=for-the-badge&logo=dev&logoColor=white" target="_blank"></a> 
   <a href="https://gitlab.com/bussularf"><img alt="Static Badge" src="https://img.shields.io/badge/GITLAB-orange?style=for-the-badge&logo=dev&logoColor=white" target="_blank"></a>
 </div>
-  <br>
-  <br>
- <div align="center">
-  <a href="https://github.com/bussularf">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=bussularf&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bussularf&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=8732e8&height=120&section=footer"/>
+ 
